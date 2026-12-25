@@ -3,7 +3,7 @@
 This repository is a personal attempt to automate the process of converting the shortened URLs in the reference document of [Veritasium YouTube channel](https://www.youtube.com/@veritasium) into their original (redirected) links.
 
 > [!IMPORTANT]
-> This code in this repository was created solely using an LLM. So, it is important to be aware of this before using it.
+> The code in this repository was created solely using LLM. So, it is important to be aware of this before using it.
 ---
 <table>
 <tr>
@@ -17,7 +17,7 @@ This repository is a personal attempt to automate the process of converting the 
 ## Motive
 Since the links in the reference list for each Veritasium video have been put as _https:ve42.co/..._ (their own redirecting domain), there is a **greater chance of losing access to those references in the future due to some reasons**.
 
-So, I thought that it would be a more permanent solution to this problem to convert those shortened links into their original form.
+So, I thought that it would be a more permanent solution to this problem to convert those shortened links into their original form and put it in something like **Internet Archive**
 
 ## What you will need to run
 
